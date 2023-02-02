@@ -21,3 +21,11 @@ To fix it try:
 Here are some useful issues about this:
 
 - [#147](https://github.com/Mastermindzh/tidal-hifi/issues/147)
+
+# 3. You have been blocked [Not an app-specific problem]
+
+Unfortunately Tidal (not this app) seems to block certain people for unknown reasons.
+The most likely explanation is that Tidal is detecting "suspicious behaviour".
+Fortunately, these blocks are shortlived and go away on their own. Please open a ticket with Tidal itself if the problem remains.
+
+Original issue: [#78](https://github.com/Mastermindzh/tidal-hifi/issues/78)

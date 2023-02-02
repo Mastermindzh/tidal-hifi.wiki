@@ -12,7 +12,11 @@ The workaround is rather simple:
 
 Tidal-hifi will sometimes refuse to play any song or give a warning about the browser being incompatible.
 Unfortunately this seems to be an issue with `listen.tidal.com` and as such is unfixable for us.
-To fix it make sure you have the latest version of tidal-hifi and just restart the app.
+To fix it try:
+
+1. Updating tidal-hifi
+2. Restarting tidal-hifi
+3. Resetting cache: `rm -rf ~/.config/tidal-hifi/`
 
 Here are some useful issues about this:
 
